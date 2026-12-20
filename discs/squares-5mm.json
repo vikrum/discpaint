@@ -1,0 +1,17 @@
+{
+  "command" : "../.build/release/discchart --out squares-5mm.iso --media optodisc-r016@fit4 --zero-mark double --patch-mm 5 --sweep fill",
+  "created" : "2026-12-18T17:03:06Z",
+  "gutter_mm" : 1,
+  "iso" : "squares-5mm.iso",
+  "layout" : "squares",
+  "media" : "optodisc-r016@fit4",
+  "patch_mm" : 5,
+  "patches" : 186,
+  "r0_mm" : 23.917354,
+  "r1_mm" : 57.917566000000001,
+  "sectors" : 2295104,
+  "sweep" : "fill",
+  "tool" : "discchart",
+  "track_pitch_um" : 0.73833384059361795,
+  "zero_mark" : "double"
+}

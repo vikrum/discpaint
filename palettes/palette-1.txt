@@ -1,0 +1,12 @@
+# discpaint palette 1: 8 colours, swatches from discs/squares-5mm-key.csv (pass --swatches discs/squares-5mm-key.csv).
+# One line per colour: #RRGGBB  BYTES  [note]. Black (#000000) is not mapped, so it burns as the dark filler AA.
+# The RGB values are stand-ins (squares-5mm isn't photographed yet), spread out so art snaps cleanly; they are in
+# ascending byte order. Replace them with colours sampled from a photo of the burned disc once there is one.
+#FFFFFF  @22    ring 1 2nd below 0°
+#FF0000  @24    ring 2 above 0°
+#FF8000  @55    ring 2 below 0°
+#FFFF00  @56    ring 3 above 0°
+#00C000  @91    ring 3 below 0°
+#00FFFF  @92    ring 4 above 0°
+#0040FF  @135   ring 4 below 0°
+#8000FF  @185   ring 5 below 0°

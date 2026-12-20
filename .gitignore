@@ -1,0 +1,20 @@
+.build/
+.swiftpm/
+*.iso
+*-preview.png
+drive-probe/bin/
+.DS_Store
+# readback / scratch outputs
+readback-*/
+*-verify/
+user-created/
+# images and photos
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+photos/
+# scratch terminal log
+howto.txt

@@ -1,0 +1,11 @@
+discpaint
+Copyright 2026 the discpaint authors
+
+This product includes software derived from HoloDisc (https://github.com/blosmo/holodisc),
+Copyright 2026 Cosmo Scharf, licensed under the Apache License 2.0:
+- Sources/DiscKit/DVD.swift: ECMA-267 constants and data scrambler (HoloDiscCore/DVDChannel.swift),
+  spiral pitch solver (HoloDiscCore/BDParams.swift), and the per-sync-frame byte placement loop
+  (HoloDiscCore/HybridISOWriter.swift).
+- Sources/discchart/main.swift: the base list of carrier byte patterns (HoloDiscCore/BDOptics.swift,
+  DVDChannel.swift and TiltAnimationSolver.swift).
+- drive-probe/vendor/holodisc_scsi.{c,h}: HoloDisc's CSCSIBurner SCSI layer, unmodified.

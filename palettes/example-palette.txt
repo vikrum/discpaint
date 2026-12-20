@@ -1,0 +1,7 @@
+# discpaint palette: one colour per line ->  #RRGGBB  BYTES  [note]
+# BYTES = hex carrier bytes, or @N = swatch N of the chart key passed with --swatches.
+# Black is the dark filler (AA) unless you map #000000 yourself. #FF00FF and #2E2E2E are reserved.
+#FFFFFF  44    bright 6T (spokes on the cal discs)
+#FF8800  @15   pure 8T, longest escaping period
+#00AAFF  @2    0x11, all 6T
+#80FF00  @3    0x09, lowest density

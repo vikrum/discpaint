@@ -1,0 +1,8 @@
+patch,bytes_hex,note,r_in_mm,r_out_mm,angle_from_deg,angle_to_deg
+0,44,half A (0-180 deg),24.50,57.70,0.0,180.0
+1,00,half B (180-360 deg),24.50,57.70,180.0,360.0
+marker_rings_mm,25.0 30.0 35.0 40.0 45.0 50.0 55.0,,,,,
+geometry,r0 23.917500000,r1 57.920100000,,,,
+alt_geometry_bands_30-35_40-45_50-55,r0 24.082100000,r1 58.080100000,,,,
+gutter,AA,gutter,,,,
+spokes,44,0/90/180/270 deg (0 deg double width),,,,

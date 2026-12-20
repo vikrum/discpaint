@@ -1,0 +1,65 @@
+{
+  "about": "Spiral geometry per disc stock. r0/r1 are the data-zone start/end radii (mm) of the Archimedean spiral; the track pitch follows from them and the fixed DVD-R track length. Tools pick `--media NAME` (that stock's `current` calibration) or `--media NAME@ID` (a specific one). Add a new entry at the end of a stock's list, then point `current` at it. Never edit or delete old entries: burned discs refer to them by ID.",
+  "default": "optodisc-r016",
+  "media": {
+    "dvd-r-nominal": {
+      "description": "Any single-layer 4.7 GB DVD-R, ECMA-267 nominal geometry (HoloDisc's dvdR47 preset). Angles drift on real discs; use only for stock that has not been calibrated.",
+      "format": "dvd-r",
+      "current": "nominal",
+      "calibrations": [
+        {
+          "id": "nominal",
+          "r0": 24.0,
+          "r1": 58.0,
+          "date": "2026-12-15",
+          "method": "ECMA-267 nominal values, not measured",
+          "evidence": "squares-10mm.iso (IMG_8978, IMG_8985) showed concentric striations instead of squares: on OPTODISC R016 this geometry is off by about 1 rad/mm of twist"
+        }
+      ]
+    },
+    "optodisc-r016": {
+      "description": "OPTODISC R016 DVD-R (Media ID contains OPTODISC). Calibrated from photos of chart discs burned on this Mac's USB drive with Finder 'Burn Disk Image' at 4x.",
+      "format": "dvd-r",
+      "current": "fit4",
+      "calibrations": [
+        {
+          "id": "gauge-a",
+          "r0": 23.9175,
+          "r1": 57.9201,
+          "date": "2026-12-16",
+          "method": "Two-parameter fit (r0, pitch) of the hatch period per 5 mm band in IMG_8986 of gauge-split.iso; rms 0.46 rad/mm. Hypothesis A (pitch -1.9 per mille). Mirror hypothesis B (r0 24.0821, r1 58.0801) was rejected by the sign test.",
+          "photos": ["IMG_8986.JPG"],
+          "discs": ["gauge-split.iso", "gauge-signtest.iso"]
+        },
+        {
+          "id": "fit1",
+          "r0": 23.91657,
+          "r1": 57.91823,
+          "date": "2026-12-16",
+          "method": "Sign test (A bands smooth, B bands hatched) and refit of the residual A-band twist (0.305 rad/mm at 37.5 mm, 0.284 at 47.5 mm). Pitch 0.738364 um. Remaining uncertainty about 0.05 rad/mm.",
+          "photos": ["IMG_8988.JPG", "IMG_8990.JPG", "IMG_8991.JPG"],
+          "discs": ["gauge-signtest.iso"]
+        },
+        {
+          "id": "fit2",
+          "r0": 23.91731,
+          "r1": 57.91778,
+          "date": "2026-12-16",
+          "method": "analysis/refit2.py: three discs combined. Traced patch edges of squares-10mm-cal.iso in IMG_9003 (rim ellipse fit), residual about 0.138 - 232/r^2 rad/mm, mostly an r0 error. Pitch 0.738341 um.",
+          "photos": ["IMG_9003.JPG"],
+          "discs": ["squares-10mm-cal.iso"]
+        },
+        {
+          "id": "fit4",
+          "r0": 23.917354,
+          "r1": 57.917566,
+          "date": "2026-12-16",
+          "method": "analysis/refit3.py: disc 4 (squares-10mm-cal2.iso) in IMG_9010, perspective-rectified with analysis/homog.py (rim and hub conics), 12 traced edges; chi2 2.7 over 15 radii. Change from fit2: r1 -0.21 um, pitch -9.5 ppm. Pitch 0.7383342 um.",
+          "photos": ["IMG_9010.JPG"],
+          "discs": ["squares-10mm-cal2.iso"],
+          "status": "current; squares-10mm-cal3.iso and squares-10mm-cal4.iso were written with it and still need photos to confirm"
+        }
+      ]
+    }
+  }
+}
