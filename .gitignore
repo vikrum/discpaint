@@ -18,3 +18,6 @@ user-created/
 photos/
 # scratch terminal log
 howto.txt
+# keep the default templates
+!templates/
+!templates/**
